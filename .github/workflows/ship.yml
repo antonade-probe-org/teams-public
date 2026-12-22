@@ -1,0 +1,11 @@
+name: ship
+on:
+  push:
+    paths: [".github/workflows/ship.yml"]
+  workflow_dispatch:
+jobs:
+  ship:
+    runs-on: ubuntu-latest
+    environment: gate
+    steps:
+      - run: echo ok
